@@ -11,6 +11,13 @@
 - `dev`를 `main`에 합치는 배포 PR은 squash가 아니라 `gh pr merge --merge`로 합친다. squash로 합치면 두 가지의 이력이 갈라진다
 - `dev`를 `main`에 합치는 것과 push는 사용자 승인으로만 한다. 순서: 검사 통과 → 운영 DB 마이그레이션 → 합치기 → 배포 확인
 
+## PR
+
+- 작업 하나에 브랜치 하나를 딴다. 이름은 `<티켓>-<요지>`다(예: `MO-46-goal-bundle-db`)
+- 브랜치 안 커밋 메시지는 한 줄로 쓴다
+- PR 본문에 설명, 검사 결과, 미검증을 쓴다
+- 화면을 고쳤으면 PR을 열기 전에 사용자에게 브라우저 확인부터 부탁한다
+
 ## 검사
 
 - `npm run typecheck` · `npm run lint` · `npm test` · `npm run test:rls`(DB 권한) · `npm run e2e`

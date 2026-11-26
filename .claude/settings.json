@@ -1,0 +1,7 @@
+{
+  "claudeMdExcludes": [
+    "C:/Users/*/.claude/CLAUDE.md",
+    "C:/Users/*/.claude/rules/**"
+  ],
+  "autoMemoryEnabled": false
+}
